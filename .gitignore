@@ -2,3 +2,5 @@
 *.png
 *.jpeg
 *.jpg
+config.bat
+node_modules
